@@ -2,7 +2,7 @@
   "meta": {
     "title": "URI Instructor Development Calendar: Professional Development from URI and Member Organizations",
     "subtitle": "Available professional development from URI's member organizations",
-    "lastUpdated": "2026-12-16T00:56:21.066Z",
+    "lastUpdated": "2026-12-16T15:50:12.367Z",
     "dataVersion": 1,
     "notes": [
       "The three starter DOCX files were imported locally on June 2, 2026.",
@@ -12,14 +12,14 @@
       "URI Provost Office mentoring/training plan events were added from the uploaded 2026 plan on July 27, 2026.",
       "Audience chips replaced List chips on July 27, 2026; audience/career-stage duplicates were removed from topic labels."
     ],
-    "nextUpdateRecommended": "2026-12-23T00:56:21.066Z",
+    "nextUpdateRecommended": "2026-12-23T15:50:12.367Z",
     "sourceSnapshots": [
       {
         "key": "uri_atl_fall_2026",
         "provider": "URI-ATL",
         "label": "URI ATL Fall 2026 programming",
         "url": "https://web.uri.edu/atl/fall-2026-atl-programming/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Teaching",
@@ -43,7 +43,7 @@
         "provider": "NCFDD",
         "label": "URI NCFDD membership page",
         "url": "https://web.uri.edu/diversity/training/national-center-for-faculty-development-diversity-ncfdd/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [],
         "detectedDates": [],
@@ -55,7 +55,7 @@
         "provider": "NCFDD",
         "label": "NCFDD 14-Day Writing Challenge",
         "url": "https://www.ncfdd.org/programs/14-day-writing-challenge/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "14-Day Writing Challenge",
@@ -87,7 +87,7 @@
         "provider": "NCFDD",
         "label": "NCFDD events and webinar archive",
         "url": "https://www.ncfdd.org/category/events-and-webinars/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -136,7 +136,7 @@
         "provider": "CIRTL",
         "label": "URI ATL CIRTL page",
         "url": "https://web.uri.edu/atl/graduate-students/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [],
         "detectedDates": [],
@@ -148,7 +148,7 @@
         "provider": "CIRTL",
         "label": "CIRTL upcoming events and courses",
         "url": "https://cirtl.net/events/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -190,14 +190,14 @@
           }
         ],
         "title": "Events",
-        "snippet": "Events from December 15 &#8211; February 24, 2027 &#8211; CIRTL Network Skip to main content CIRTL Central Team Log In Calendar Contact Us About About CIRTL Why CIRTL Values Core Ideas Learning Goals Achievement Levels News Contact Us The CIRTL Network Institutions Leadership CIRTL Central Alumni Network Events &#038; Courses Upcoming Past How to Attend CIRT"
+        "snippet": "Events from December 16 &#8211; February 24, 2027 &#8211; CIRTL Network Skip to main content CIRTL Central Team Log In Calendar Contact Us About About CIRTL Why CIRTL Values Core Ideas Learning Goals Achievement Levels News Contact Us The CIRTL Network Institutions Leadership CIRTL Central Alumni Network Events &#038; Courses Upcoming Past How to Attend CIRT"
       },
       {
         "key": "cirtl_summer_2026",
         "provider": "CIRTL",
         "label": "CIRTL Summer 2026 programming",
         "url": "https://cirtl.net/summer-2026-cirtl-network-programming/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -210,16 +210,16 @@
             "iso": "2026-04-24"
           },
           {
-            "label": "July 24, 2025",
-            "iso": "2025-07-24"
-          },
-          {
-            "label": "December 4, 2024",
-            "iso": "2024-12-04"
-          },
-          {
             "label": "November 22, 2022",
             "iso": "2022-11-22"
+          },
+          {
+            "label": "December 1, 2026",
+            "iso": "2026-12-01"
+          },
+          {
+            "label": "July 24, 2025",
+            "iso": "2025-07-24"
           }
         ],
         "title": "Summer 2026 CIRTL Network Programming",
@@ -230,7 +230,7 @@
         "provider": "EAB",
         "label": "EAB Higher Education AI Resource Center",
         "url": "https://eab.com/resources/resource-center/higher-education-ai-resource-center/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -246,7 +246,7 @@
         "provider": "EAB",
         "label": "EAB Construction Kit for Faculty AI Resources",
         "url": "https://eab.com/resources/tool/construction-kit-faculty-ai-resources/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -261,7 +261,7 @@
         "provider": "CUR",
         "label": "CUR Community event calendar",
         "url": "https://community.cur.org/events/calendar",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI",
@@ -310,7 +310,7 @@
         "provider": "CUR",
         "label": "CUR COEUR 2.0",
         "url": "https://www.cur.org/resources-publications/coeur-2-0/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "COEUR",
@@ -330,7 +330,7 @@
         "provider": "CUR",
         "label": "CUR mentoring insight page",
         "url": "https://www.cur.org/insights/mentoring/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Mentoring"
@@ -344,7 +344,7 @@
         "provider": "AAC&U",
         "label": "AAC&U AI Week listing",
         "url": "https://hawksites.newpaltz.edu/fdc/2026/04/21/aac-apr-27-30/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI"
@@ -363,7 +363,7 @@
         "provider": "CUR",
         "label": "CUR Enhanced Membership activation",
         "url": "https://www.cur.org/membership-community/membership/activate-enhanced-membership-benefits/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [],
         "detectedDates": [],
@@ -375,7 +375,7 @@
         "provider": "CUR",
         "label": "CUR ConnectUR",
         "url": "https://www.cur.org/events-services/connectur/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "ConnectUR",
@@ -424,7 +424,7 @@
         "provider": "CUR",
         "label": "CUR Grant Dialogues",
         "url": "https://www.cur.org/events-services/dialogues/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Grant Dialogues",
@@ -465,7 +465,7 @@
         "provider": "CUR",
         "label": "CUR on-demand learning courses",
         "url": "https://www.cur.org/events-services/on-demand-learning-courses/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "AI"
@@ -479,7 +479,7 @@
         "provider": "CIRTL",
         "label": "CIRTL Instructor Materials",
         "url": "https://cirtl.net/instructor-materials/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Instructor Materials",
@@ -494,7 +494,7 @@
         "provider": "CIRTL",
         "label": "CIRTL Teaching-as-Research",
         "url": "https://cirtl.net/teaching-as-research/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Teaching-as-Research"
@@ -508,7 +508,7 @@
         "provider": "CIRTL",
         "label": "CIRTL Disciplinary Learning Communities",
         "url": "https://cirtl.net/disciplinary-learning-communities/",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Disciplinary Learning Communities",
@@ -523,7 +523,7 @@
         "provider": "Other",
         "label": "Brown Advance-CTR Research Mentoring Training Programs",
         "url": "https://advancectr.brown.edu/events-training/research-mentoring-training-programs",
-        "lastFetched": "2026-12-16T00:56:21.066Z",
+        "lastFetched": "2026-12-16T15:50:12.367Z",
         "status": "ok",
         "keywordsFound": [
           "Research Mentoring Training",
